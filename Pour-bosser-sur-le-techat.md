@@ -14,4 +14,5 @@ define("DB_CHARSET", "utf8");
 /*
   temps en secondes de vérification de nouveaux message
  */
+
 define("AJAX_REFRESH", 3);
